@@ -105,27 +105,39 @@ i{
 }
 .tech-logo{
     display: flex;
+    flex-wrap: wrap;
     gap: 32px;
     justify-content: center;
     align-items: flex-end;
     margin-top: 80px;
 
 }
-.languagelogo{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-
-}
 .languagelogo img{
     height: 64px;
-    width: auto;
+    width: 300px;
     display: block;
+    
 }
 .tech-name{
     margin-top: 12px;
-    font-size: 1rem;
+    font-size: 20px;
     text-align: center;
+    opacity: 0;
+}
+.languagelogo:hover .tech-name{
+    opacity: 1;
 
 }
+.project-image img{
+    height: 70vh;
+    width: 700px;
+    margin-left: 400px;
+    margin-top: 70px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    box-shadow: 20px 20px 10px rgba(0, 0, 0, 0.616);
+ 
+}
+    
+
 
